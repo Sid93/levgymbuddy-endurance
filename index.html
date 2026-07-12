@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>LevGymBuddy — Endurance Engine</title>
+  <meta name="description" content="Personalized dual-goal running plan: Half Marathon in August, 50K Ultra in December.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23000'/><text x='50' y='64' font-size='52' text-anchor='middle' fill='%23c8ff57'>🏃</text></svg>">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo"><span>LEVRAM<br>FITNESS</span></div>
+        <div>
+          <h1>Endurance Engine</h1>
+          <small>LEVGYMBUDDY · PERSONAL PLAN</small>
+        </div>
+      </div>
+      <nav class="tabs">
+        <button class="tab active" data-view="overviewView">Overview</button>
+        <button class="tab" data-view="scheduleView">Schedule</button>
+        <button class="tab" data-view="pacesView">Paces</button>
+        <button class="tab" data-view="strengthView">Strength &amp; Ultra</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="overviewView" class="view active"></section>
+    <section id="scheduleView" class="view"></section>
+    <section id="pacesView" class="view"></section>
+    <section id="strengthView" class="view"></section>
+  </main>
+
+  <footer class="wrap">
+    <p>Built from your Strava data · Progress saved on this device</p>
+    <p style="margin-top:10px"><button class="resetbtn" id="resetBtn">Reset progress</button></p>
+  </footer>
+
+  <script src="plan.js"></script>
+</body>
+</html>
